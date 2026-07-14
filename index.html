@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retropia Mini Games</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f111a;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            color: #4f46e5;
+            margin-bottom: 5px;
+            font-size: 24px;
+        }
+        p.subtitle {
+            color: #94a3b8;
+            margin-bottom: 25px;
+            font-size: 14px;
+            text-align: center;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            width: 100%;
+            max-width: 500px;
+        }
+        .card {
+            background-color: #1e2235;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            text-decoration: none;
+            color: white;
+            transition: transform 0.2s, background-color 0.2s;
+            border: 1px solid #2e344e;
+        }
+        .card:active {
+            transform: scale(0.95);
+            background-color: #2e344e;
+        }
+        .icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #f8fafc;
+        }
+        .desc {
+            font-size: 11px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Retropia Arcade</h1>
+    <p class="subtitle">Scegli un gioco e inizia la tua partita direttamente in Telegram!</p>
+
+    <div class="grid">
+        <!-- Игра 1: 2048 -->
+        <a href="https://gabrielecirulli.github.io/2048/" class="card">
+            <div class="icon">🧩</div>
+            <div class="title">2048</div>
+            <div class="desc">Unisci i blocchi e segna il record</div>
+        </a>
+
+        <!-- Игра 2: Hextris -->
+        <a href="https://hextris.github.io/hextris/" class="card">
+            <div class="icon">🔷</div>
+            <div class="title">Hextris</div>
+            <div class="desc">Rompicapo geometrico frenetico</div>
+        </a>
+
+        <!-- Игра 3: Clumsy Bird -->
+        <a href="https://ellisonleao.github.io/clumsy-bird/" class="card">
+            <div class="icon">🐦</div>
+            <div class="title">Clumsy Bird</div>
+            <div class="desc">Vola e schiva tutti gli ostacoli</div>
+        </a>
+
+        <!-- Игра 4: Змейка -->
+        <a href="https://jakesgordon.github.io/javascript-snakes/" class="card">
+            <div class="icon">🐍</div>
+            <div class="title">Snake</div>
+            <div class="desc">Il grande classico intramontabile</div>
+        </a>
+
+        <!-- Игра 5: Сапер -->
+        <a href="https://ignaciobuenavida.github.io/minesweeper/" class="card">
+            <div class="icon">💣</div>
+            <div class="title">Prato Fiorito</div>
+            <div class="desc">Trova le mine e salva il campo</div>
+        </a>
+    </div>
+
+</body>
+</html>
